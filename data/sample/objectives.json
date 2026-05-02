@@ -1,0 +1,27 @@
+[
+  {
+    "id": "emergency-fund",
+    "label": "Emergency fund (6 months)",
+    "targetAmount": 18000,
+    "currency": "EUR",
+    "fundedAmount": 12500,
+    "notes": "6 months of essential expenses in a high-yield account."
+  },
+  {
+    "id": "house-deposit",
+    "label": "Home deposit",
+    "targetAmount": 80000,
+    "currency": "EUR",
+    "fundedAmount": 22000,
+    "deadline": "2028-06",
+    "notes": "20% on a ~€400k place. Saved in low-volatility funds."
+  },
+  {
+    "id": "sabbatical",
+    "label": "Sabbatical year",
+    "targetAmount": 30000,
+    "currency": "EUR",
+    "fundedAmount": 8200,
+    "deadline": "2030-01"
+  }
+]

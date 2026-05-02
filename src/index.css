@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface-0 text-ink-1 font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #DEDDD8;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C8C7C2;
+  }
+}
+
+::selection {
+  background: rgba(140, 100, 21, 0.15);
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  border: 1.5px solid #A3A3AB;
+  border-radius: 4px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+input[type="checkbox"]:hover { border-color: #76767F; }
+input[type="checkbox"]:checked { background: #8C6415; border-color: #8C6415; }
+input[type="checkbox"]:checked::after {
+  content: '';
+  position: absolute;
+  left: 5px; top: 2px;
+  width: 5px; height: 9px;
+  border: solid #FFFFFF;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Markdown rendering for advisor reports */
+.markdown {
+  @apply text-ink-1;
+}
+.markdown h1 {
+  @apply font-serif text-3xl mb-4 mt-2 text-ink-1;
+}
+.markdown h2 {
+  @apply font-serif text-2xl mb-3 mt-8 text-ink-1;
+}
+.markdown h3 {
+  @apply font-sans text-base font-semibold mb-2 mt-6 text-ink-1 uppercase tracking-wide;
+}
+.markdown p {
+  @apply text-base leading-relaxed mb-4 text-ink-2;
+}
+.markdown ul, .markdown ol {
+  @apply pl-6 mb-4 space-y-1.5 text-ink-2;
+}
+.markdown ul { list-style: disc; }
+.markdown ol { list-style: decimal; }
+.markdown li { @apply leading-relaxed; }
+.markdown strong { @apply font-semibold text-ink-1; }
+.markdown em { @apply italic; }
+.markdown a { @apply text-accent-gold underline; }
+.markdown code {
+  @apply font-mono text-sm bg-surface-2 px-1.5 py-0.5 rounded;
+}
+.markdown blockquote {
+  @apply border-l-2 border-accent-gold pl-4 italic text-ink-2 my-4;
+}
+.markdown hr {
+  @apply border-rule my-6;
+}
+.markdown table {
+  @apply w-full text-sm my-4 border-collapse;
+}
+.markdown th, .markdown td {
+  @apply text-left py-2 px-3 border-b border-rule;
+}
+.markdown th {
+  @apply font-semibold text-ink-1 bg-surface-2/50;
+}

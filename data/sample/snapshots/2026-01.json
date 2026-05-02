@@ -1,0 +1,15 @@
+{
+  "date": "2026-01-31",
+  "balances": {
+    "checking-eur": 2680,
+    "checking-usd": 720,
+    "savings-eur": 9700,
+    "emergency-eur": 11500,
+    "broker-world-etf": 19250,
+    "broker-bonds": 4280,
+    "isa-gbp": 8050,
+    "pension": 25100,
+    "credit-card": 940,
+    "student-loan": 14600
+  }
+}

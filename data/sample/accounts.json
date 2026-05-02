@@ -1,0 +1,12 @@
+[
+  { "id": "checking-eur",    "name": "Checking (EUR)",     "category": "cash",        "currency": "EUR" },
+  { "id": "checking-usd",    "name": "USD spending",       "category": "cash",        "currency": "USD" },
+  { "id": "savings-eur",     "name": "High-yield savings", "category": "savings",     "currency": "EUR" },
+  { "id": "emergency-eur",   "name": "Emergency fund",     "category": "savings",     "currency": "EUR" },
+  { "id": "broker-world-etf","name": "World index ETF",    "category": "investments", "currency": "EUR" },
+  { "id": "broker-bonds",    "name": "Bond fund",          "category": "investments", "currency": "EUR" },
+  { "id": "isa-gbp",         "name": "Stocks & Shares ISA","category": "investments", "currency": "GBP" },
+  { "id": "pension",         "name": "Workplace pension",  "category": "retirement",  "currency": "EUR" },
+  { "id": "credit-card",     "name": "Credit card",        "category": "credit",      "currency": "EUR" },
+  { "id": "student-loan",    "name": "Student loan",       "category": "loans",       "currency": "GBP" }
+]

@@ -1,0 +1,19 @@
+node_modules
+dist
+.DS_Store
+*.log
+.claude/
+.vscode/
+.idea/
+
+# All user data is local — only the sample seed and .gitkeep are tracked
+data/*
+!data/.gitkeep
+!data/sample/
+!data/sample/**
+
+# Generated output of the data plugin
+public/data/processed/
+
+# Cached FX rates
+.exchange-rates-cache.json

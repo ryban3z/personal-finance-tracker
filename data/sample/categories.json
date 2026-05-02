@@ -1,0 +1,8 @@
+[
+  { "id": "cash",        "label": "Cash",        "kind": "asset",     "order": 1 },
+  { "id": "savings",     "label": "Savings",     "kind": "asset",     "order": 2 },
+  { "id": "investments", "label": "Investments", "kind": "asset",     "order": 3 },
+  { "id": "retirement",  "label": "Retirement",  "kind": "asset",     "order": 4 },
+  { "id": "credit",      "label": "Credit cards","kind": "liability", "order": 5 },
+  { "id": "loans",       "label": "Loans",       "kind": "liability", "order": 6 }
+]
