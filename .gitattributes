@@ -1,0 +1,18 @@
+# Normalise all text files to LF in the repo.
+# Git converts to native line endings on checkout per `core.autocrlf`.
+* text=auto eol=lf
+
+# Files where LF is required regardless of platform
+*.sh    text eol=lf
+*.mjs   text eol=lf
+*.js    text eol=lf
+*.jsx   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.css   text eol=lf
+*.html  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+
+# Treat lockfile as generated (collapse in PR diffs)
+package-lock.json linguist-generated=true
